@@ -60,7 +60,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Login',
+                        'Welcome',
                         style: TextStyle(
                           fontSize: 26,
                           fontWeight: FontWeight.w600,
