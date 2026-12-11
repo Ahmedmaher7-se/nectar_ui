@@ -102,7 +102,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       TextButton(
                         onPressed: () {},
                         child: Text(
-                          'Forgot Password?',
+                          'Forgot Passwor',
                           style: TextStyle(color: AppColors.darkColor),
                         ),
                       ),
