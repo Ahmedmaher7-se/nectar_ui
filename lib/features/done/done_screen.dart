@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:nectar_ui/core/utils/colors.dart';
-import 'package:nectar_ui/features/home/pages/home_screen.dart';
 import 'package:nectar_ui/features/main/main_app_screen.dart';
 
 class DoneScreen extends StatelessWidget {
