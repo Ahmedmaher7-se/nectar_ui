@@ -39,7 +39,7 @@ class WelcomeScreen extends StatelessWidget {
                 ),
                 Gap(30),
                 Text(
-                  'Welcome\nto our store',
+                  'MomenMaher\nto our store',
                   textAlign: TextAlign.center,
                   style: TextStyles.titleStyle(
                     color: AppColors.whiteColor,
