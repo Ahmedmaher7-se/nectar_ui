@@ -60,7 +60,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Login',
+                        'welcome',
                         style: TextStyle(
                           fontSize: 26,
                           fontWeight: FontWeight.w600,
@@ -110,7 +110,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                   SizedBox(height: 20),
                   MainButton(
-                    text: 'Login',
+                    text: 'welcome',
                     onPressed: () {
                       if (formKey.currentState!.validate()) {
                         pushAndRemoveUntil(context, MainAppScreen());
